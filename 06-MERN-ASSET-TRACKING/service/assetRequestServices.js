@@ -3,7 +3,7 @@ const mongoose = require("mongoose");
 
 const AssetRequest = require("../model/assetrequestschema");
 const Asset = require("../model/assetschema");
-const User = require("../model/userschema");
+const User = require("../model/userSchema");
 
 const createHttpError = (statusCode, message) => {
   const err = new Error(message);

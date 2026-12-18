@@ -1,6 +1,6 @@
 
 const mongoose = require("mongoose");
-const User = require("../model/userschema");
+const User = require("../model/userSchema");
 
 const createHttpError = (statusCode, message) => {
   const err = new Error(message);
